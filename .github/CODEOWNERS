@@ -1,0 +1,20 @@
+# CODEOWNERS는 실제 GitHub 사용자(@username) 또는 Team(@org/team)으로 교체하세요.
+# 아래 @jwb0501은 저장소 소유자를 초기 기본 책임자로 둔 안전한 시작점입니다.
+# 팀 구성이 확정되면 예시를 참고해 더 구체적인 경로 규칙을 추가하세요.
+
+# 모든 변경의 기본 리뷰 책임자
+* @jwb0501
+
+# 정책과 GitHub 운영 파일은 기본 책임자 승인을 요구
+/docs/ @jwb0501
+/.github/ @jwb0501
+
+# 실제 프로젝트에 적용할 때 주석을 해제하고 Team 이름을 교체하는 예시:
+# /apps/backend-api/        @your-org/backend-team
+# /apps/web/                @your-org/frontend-team
+# /services/ai-service/     @your-org/ai-team
+# /data/                    @your-org/data-team
+# /infrastructure/          @your-org/platform-team @your-org/project-leads
+# /packages/api-contracts/  @your-org/backend-team @your-org/frontend-team @your-org/project-leads
+# /data/migrations/         @your-org/data-team @your-org/project-leads
+# /docs/architecture/       @your-org/project-leads
